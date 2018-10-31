@@ -5,3 +5,6 @@ Command to Flash new CPLD Program
 
 Command to Flash new xvsf firmware  
 - pirate-loader --dev=COM25 --hex=bpv3-xsvf-vb.hex
+
+Programmer Connections  
+- http://dangerousprototypes.com/docs/Bus_Pirate_JTAG_XSVF_player
